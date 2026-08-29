@@ -1,4 +1,4 @@
-# Hi, I'm CCao 👋
+# Hi, I'm Chunyang 👋
 
 `AI / ML Builder` · `Applied NLP` · `Intelligent Systems`
 
