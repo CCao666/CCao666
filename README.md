@@ -1,28 +1,8 @@
 # Hi, I'm Chunyang 👋
 
-`AI / ML Builder` · `Applied NLP` · `Intelligent Systems`
+`Senior Data Scientist` · `MS CSE @ GT` · `AI/ML Builder`
 
 I build practical AI systems that turn models into useful products. My recent work focuses on financial research, legal retrieval, cloud inference, and production-ready machine learning workflows.
-
-## Featured Project
-
-### [Real-Time Predictive Maintenance ML Platform](https://github.com/CCao666/predictive-maintenance-mlops)
-
-An end-to-end MLOps system that predicts turbofan engine remaining useful life
-from NASA C-MAPSS sensor streams and connects model output to monitoring,
-alerting, and operational decisions.
-
-[![Predictive Maintenance Grafana dashboard](https://raw.githubusercontent.com/CCao666/predictive-maintenance-mlops/main/docs/assets/grafana-fd001-rul.png)](https://github.com/CCao666/predictive-maintenance-mlops)
-
-`PyTorch` · `LSTM` · `MLflow` · `FastAPI` · `Kafka` · `PostgreSQL` · `Prometheus` · `Grafana` · `Kubernetes`
-
-- Streams per-engine telemetry through Kafka into a stateful LSTM inference pipeline.
-- Tracks and promotes versioned models through the MLflow Model Registry and MinIO.
-- Detects online feature drift, persists predictions and alerts, and visualizes RUL trends in Grafana.
-- Deploys stateless services to a local kind cluster with health probes, multiple replicas, HPA, and automated recovery.
-- Validates the full path with unit, integration, Kubernetes smoke, and container publishing workflows in GitHub Actions.
-
-[**Explore the project →**](https://github.com/CCao666/predictive-maintenance-mlops)
 
 ### What I'm building
 
