@@ -16,7 +16,7 @@ I build practical AI systems that turn models into useful products. My recent wo
 ### Interests
 
 - AI agents and retrieval-augmented generation
-- Financial and legal AI
+- AI Investment
 - NLP, model adaptation, and evaluation
 - MLOps and cloud-native inference
 
