@@ -6,6 +6,7 @@ I build practical AI systems that turn models into useful products. My recent wo
 
 ### What I'm building
 
+- **[Loan Risk Platform](https://github.com/CCao666/loan-risk-platform)** — a credit risk pipeline that compares XGBoost and LightGBM with FICO/DTI rules at matched approval rates.
 - **[Real-Time Predictive Maintenance ML Platform](https://github.com/CCao666/predictive-maintenance-mlops)** — a production-style streaming MLOps platform for LSTM-based RUL prediction, drift monitoring, alerts, and Kubernetes deployment.
 - **[Financial Research Agent](https://github.com/CCao666/Financial-Research-Agent)** — a no-RAG, multi-agent financial research system built with OpenAI, LangGraph, Streamlit, and MCP.
 - **[JurisAI](https://github.com/CCao666/JurisAI)** — a high-precision RAG assistant for U.S. law.
