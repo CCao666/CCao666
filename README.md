@@ -27,6 +27,6 @@ I build practical AI systems that turn models into useful products. My recent wo
 
 ### Connect
 
-[Gmail](caochunyang2@gmail.com) · Open to collaborating on applied AI and machine learning projects.
+[Gmail](mailto:caochunyang2@gmail.com) · Open to collaborating on applied AI and machine learning projects.
 
 > I enjoy building AI systems that are not only intelligent, but useful, measurable, and ready for the real world.
